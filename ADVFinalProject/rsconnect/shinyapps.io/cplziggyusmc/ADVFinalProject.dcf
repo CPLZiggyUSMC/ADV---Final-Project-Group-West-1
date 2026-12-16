@@ -1,0 +1,13 @@
+name: ADVFinalProject
+title: ADVFinalProject
+username: cplziggyusmc
+account: cplziggyusmc
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18626929
+appGuid:
+bundleId: 12952500
+url: https://cplziggyusmc.shinyapps.io/ADVFinalProject/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
